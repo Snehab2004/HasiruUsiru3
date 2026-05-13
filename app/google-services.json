@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "465221332771",
+    "project_id": "hasiruusiru-d8c03",
+    "storage_bucket": "hasiruusiru-d8c03.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:465221332771:android:287c0a610d33fa2b7a2696",
+        "android_client_info": {
+          "package_name": "com.example.hasiruusiru"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTX7DVJ_IUmVQbPJRxlJSmD-K61F_Jxrw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
